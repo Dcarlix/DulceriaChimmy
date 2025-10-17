@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="DulceriaChimmy.Views.Registrarse"
+             Title="Registrarse"
+             BackgroundColor="#db91c3">
+    <ScrollView>
+        <VerticalStackLayout HorizontalOptions="Center" Spacing="15">
+            <Label Text="Dulceria Chimmy" FontSize="60" FontFamily="Sweet" FontAttributes="Bold" TextColor="#FFE328" Margin="5"/>
+            <Label Text="Registrate" FontSize="56" FontFamily="Sweet" HorizontalOptions="Center" TextColor="#C9BBF4" FontAttributes="Bold"/>
+            <Label Text="Nombre: " FontFamily="Sweet" TextColor="#FFE328" FontSize="28"/>
+            <Entry Text="{Binding Nombre}" FontFamily="Sweet" BackgroundColor="#9AD4D6" TextColor="#FF845E" FontSize="18"/>
+            <Label Text="Telefono (sin guiones): " FontFamily="Sweet" TextColor="#FFE328" FontSize="28"/>
+            <Entry Text="{Binding Tel}" FontFamily="Sweet" BackgroundColor="#9AD4D6" TextColor="#FF845E" FontSize="18"/>
+            <Label Text="Usuario: " FontFamily="Sweet" TextColor="#FFE328" FontSize="28"/>
+            <Entry Text="{Binding Correo}" FontFamily="Sweet" BackgroundColor="#9AD4D6" TextColor="#FF845E" FontSize="18"/>
+            <Label Text="Contraseña: " FontFamily="Sweet" TextColor="#FFE328" FontSize="28"/>
+            <Entry Text="{Binding Contrasenna}" FontFamily="Sweet" BackgroundColor="#9AD4D6" TextColor="#FF845E" FontSize="18"/>
+            <Button Text="Registrarse" Clicked="Button_Clicked" FontFamily="Sweet" Background="#D7F9F1" TextColor="#C9BBF4" BorderColor="#C9BBF4" BorderWidth="3" FontSize="18" FontAttributes="Bold" Margin="10"/>
+            <Button Text="Regresar" Clicked="Button_Clicked_1" FontFamily="Sweet" Background="#D7F9F1" TextColor="#C9BBF4" BorderColor="#C9BBF4" BorderWidth="3" FontSize="18" FontAttributes="Bold" Margin="10"/>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

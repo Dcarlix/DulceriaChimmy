@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="DulceriaChimmy.Views.Proximamente"
+             Title="Tienda Chimmy"
+             BackgroundColor="#db91c3">
+    <ScrollView>
+        <VerticalStackLayout HorizontalOptions="Center" Spacing="15">
+            
+            <Label Text="Proximamente...." FontSize="60" FontFamily="Sweet" FontAttributes="Bold" TextColor="#FFE328" Margin="10" HorizontalOptions="Center"/>
+            
+            <Label Text="Estamos haciendo que tu tienda de dulces preferida sea mas grande, y con mas alcance, pero necesitamos que nos regales de tu dulce tiempo para lograrlo ;)" FontSize="26" FontFamily="Sweet" HorizontalOptions="Center" TextColor="#C9BBF4" FontAttributes="Bold" Margin="20"/>
+
+            <Image Source="elchimmy.png" WidthRequest="250" HeightRequest="250" Aspect="AspectFill" VerticalOptions="Center" HorizontalOptions="Center" />
+            
+            <Button Text="Regresar al catalogo" Clicked="Button_Clicked" FontFamily="Sweet" Background="#D7F9F1" TextColor="#C9BBF4" BorderColor="#C9BBF4" BorderWidth="3" FontSize="18" FontAttributes="Bold" Margin="20"/>
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
